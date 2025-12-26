@@ -1,0 +1,39 @@
+{
+    "common": {
+        "home": "Accueil",
+        "login": "Se connecter",
+        "logout": "Se déconnecter",
+        "askQuestion": "Poser une question",
+        "pageNotFound": "Page non trouvée",
+        "goBackHome": "Retour à l’accueil"
+    },
+    "auth": {
+        "title": "Un lieu pour partager le savoir",
+        "subtitle": "Mieux comprendre le monde",
+        "email": "E-mail",
+        "password": "Mot de passe",
+        "forgotPassword": "Mot de passe oublié ?",
+        "social": {
+            "google": "Continuer avec Google",
+            "facebook": "Continuer avec Facebook"
+        },
+        "form": {
+            "email": "Votre e-mail",
+            "password": "Votre mot de passe",
+            "submit": "Se connecter",
+            "forgot": "Mot de passe oublié ?"
+        }
+    },
+    "notFound": {
+        "title": "Page introuvable",
+        "description": "La page que vous recherchez n’existe pas ou a été déplacée. Ne vous inquiétez pas — la connaissance vous attend toujours.",
+        "actions": {
+            "home": "Retour à l’accueil",
+            "ask": "Poser une question"
+        }
+    },
+    "footer": {
+        "privacy": "Confidentialité",
+        "terms": "Conditions"
+    }
+}

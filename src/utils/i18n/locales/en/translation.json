@@ -1,0 +1,39 @@
+{
+    "common": {
+        "home": "Home",
+        "login": "Log in",
+        "logout": "Log out",
+        "askQuestion": "Ask a question",
+        "pageNotFound": "Page not found",
+        "goBackHome": "Go back home"
+    },
+    "auth": {
+        "title": "A place to share knowledge and better understand the world",
+        "subtitle": "Understand the world better",
+        "email": "Email",
+        "password": "Password",
+        "forgotPassword": "Forgot password?",
+        "social": {
+            "google": "Continue with Google",
+            "facebook": "Continue with Facebook"
+        },
+        "form": {
+            "email": "Your email",
+            "password": "Your password",
+            "submit": "Sign in",
+            "forgot": "Forgot password?"
+        }
+    },
+    "notFound": {
+        "title": "Page not found",
+        "description": "The page you are looking for doesn’t exist or has been moved. Don’t worry — knowledge is still waiting for you.",
+        "actions": {
+            "home": "Go back home",
+            "ask": "Ask a question"
+        }
+    },
+    "footer": {
+        "privacy": "Privacy",
+        "terms": "Terms"
+    }
+}

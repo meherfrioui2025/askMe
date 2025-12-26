@@ -1,0 +1,114 @@
+@use "./variables" as *;
+
+.auth {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  font-family: system-ui, -apple-system, sans-serif;
+
+  &__background {
+    position: absolute;
+    height: 100vh;
+    width: 100%;
+    inset: 0;
+    background: url("../assets/bg-logo-ask-me.avif") center / cover no-repeat;
+    z-index: 0;
+  }
+
+  &__card {
+    position: relative;
+    z-index: 1;
+    width: 600px;
+    max-width: 95%;
+    background: $bg-white;
+    border-radius: $radius;
+    padding: 40px 50px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+    text-align: center;
+  }
+
+  &__logo {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    border-radius: 500%;
+  }
+
+  &__subtitle {
+    color: $text-light;
+    margin-bottom: 30px;
+    font-size: 15px;
+  }
+
+  &__footer {
+    margin-top: 25px;
+    font-size: 12px;
+    color: $text-light;
+  }
+}
+
+.auth-form {
+  display: flex;
+  gap: 20px;
+
+  &__social {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    flex: 1;
+  }
+
+  &__divider {
+    position: relative;
+    text-align: center;
+    color: $text-light;
+
+    span {
+      background: $bg-white;
+      padding: 0 10px;
+      position: relative;
+      z-index: 1;
+    }
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 100%;
+      background: #e5e7eb;
+      width: 1px;
+    }
+  }
+
+  &__login {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 2;
+
+    input {
+      padding: 12px;
+      border-radius: 6px;
+      border: 1px solid $border;
+      font-size: 14px;
+      width: 100%;
+
+      &:focus {
+        outline: none;
+        border-color: $secondary;
+      }
+    }
+  }
+
+  &__forgot {
+    font-size: 13px;
+    color: $secondary;
+    text-decoration: none;
+    text-align: right;
+  }
+}
